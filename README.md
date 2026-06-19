@@ -504,6 +504,7 @@ npm run type-check # Check TypeScript types
 - **API Types**: See [types.ts](src/types.ts) for complete TypeScript definitions
 - **MCP Tools**: See [tools.ts](src/tools.ts) for all 10 tool implementations with Zod validation
 - **Analytics Engine**: See [keepa-client.ts](src/keepa-client.ts) for advanced algorithms
+- **Product Research Workflow**: See [docs/product-research-workflow.md](docs/product-research-workflow.md) for using Keepa signals in product research decisions
 
 ---
 
